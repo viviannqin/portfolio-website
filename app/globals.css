@@ -686,6 +686,19 @@ body {
   animation: none;
 }
 
+.term__hint {
+  margin-left: 0.75ch;
+  color: var(--term-muted);
+  font-style: italic;
+  pointer-events: none;
+  animation: hintIn 1.2s ease 0.6s both;
+}
+
+@keyframes hintIn {
+  from { opacity: 0; }
+  to { opacity: 0.6; }
+}
+
 .term__input {
   position: absolute;
   left: 0;

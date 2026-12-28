@@ -118,6 +118,7 @@ const Terminal = forwardRef(function Terminal(
   const [caret, setCaret] = useState(0);
   const [focused, setFocused] = useState(false);
   const [historyIndex, setHistoryIndex] = useState(null);
+  const [showHint, setShowHint] = useState(true);
 
   const inputRef = useRef(null);
   const bodyRef = useRef(null);
@@ -240,6 +241,7 @@ const Terminal = forwardRef(function Terminal(
   const onKeyDown = (e) => {
     if (e.key === "Enter") {
       e.preventDefault();
+      if (value.trim()) setShowHint(false);
       run(value);
       setInput("");
     } else if (e.key === "Tab") {
@@ -302,6 +304,11 @@ const Terminal = forwardRef(function Terminal(
               </span>
               {value.slice(caret + 1)}
             </span>
+            {showHint && !value && (
+              <span className="term__hint" aria-hidden="true">
+                type a folder name or &apos;help&apos; to navigate
+              </span>
+            )}
             <input
               ref={inputRef}
               className="term__input"
