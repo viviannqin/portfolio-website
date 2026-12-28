@@ -86,7 +86,7 @@ export default function Home() {
             active={front === "folder"}
             onFocus={() => setFront("folder")}
             onClose={closeFolder}
-            initialOffset={{ x: 70, y: 10 }}
+            initialOffset={{ x: 0, y: 0 }}
           >
             <div key={folder.id} className="page-enter">
               <FolderContent />
