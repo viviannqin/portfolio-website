@@ -36,19 +36,19 @@ const clubs = [
 const ExperienceEntry = ({ exp }) => (
   <div className="experience-entry grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-6 md:gap-12">
     <div>
-      <h2 className="font-serif-display text-3xl sm:text-4xl font-light italic text-[#1a1a1a] leading-tight">
+      <h2 className="font-serif-display text-3xl sm:text-4xl font-light italic text-fg leading-tight">
         {exp.company}
       </h2>
-      <p className="font-serif-display text-lg sm:text-xl text-[#444] mt-2 leading-snug">
+      <p className="font-serif-display text-lg sm:text-xl text-body mt-2 leading-snug">
         {exp.title}
       </p>
-      <p className="text-xs text-[#888] mt-2 font-serif-display">{exp.period}</p>
-      <p className="font-nav text-xs text-[#888] mt-1 tracking-wider">
+      <p className="text-xs text-muted mt-2 font-serif-display">{exp.period}</p>
+      <p className="font-nav text-xs text-muted mt-1 tracking-wider">
         {exp.location}
       </p>
     </div>
     <div>
-      <p className="text-[#333] text-sm sm:text-base leading-relaxed font-serif-display mb-4">
+      <p className="text-body text-sm sm:text-base leading-relaxed font-serif-display mb-4">
         {exp.description}
       </p>
       {exp.tags && (

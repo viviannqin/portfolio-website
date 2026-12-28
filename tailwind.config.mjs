@@ -8,8 +8,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        fg: "var(--fg)",
+        body: "var(--body)",
+        muted: "var(--muted)",
       },
     },
   },

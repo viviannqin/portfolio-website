@@ -79,10 +79,10 @@ const Projects = () => {
   };
 
   return (
-    <div className="page-container page-container--wide">
+    <div className="page-container">
       <div className="page-header">
         <span className="page-title">Projects</span>
-        <span className="font-nav text-xs text-[#888]">
+        <span className="font-nav text-xs text-muted">
           {projectsData.length} selected works
         </span>
       </div>
@@ -96,15 +96,15 @@ const Projects = () => {
             className="project-card stagger-item"
           >
             <div className="project-card__top">
-              <h2 className="font-serif-display text-2xl sm:text-[1.65rem] font-light italic text-[#1a1a1a] leading-tight">
+              <h2 className="font-serif-display text-2xl sm:text-[1.65rem] font-light italic text-fg leading-tight">
                 {project.title}
               </h2>
-              <p className="text-[0.65rem] text-[#888] mt-2 font-serif-display tracking-wide">
+              <p className="text-[0.65rem] text-muted mt-2 font-serif-display tracking-wide">
                 {formatDate(project.dateStart, project.dateEnd)}
               </p>
             </div>
 
-            <p className="project-card__description text-[#444] text-sm leading-relaxed font-serif-display">
+            <p className="project-card__description text-body text-sm leading-relaxed font-serif-display">
               {project.description}
             </p>
 
@@ -116,7 +116,7 @@ const Projects = () => {
                   </span>
                 ))}
               </div>
-              <span className="project-card__link font-nav text-[0.6rem] text-[#888] mt-3 inline-block">
+              <span className="project-card__link font-nav text-[0.6rem] text-muted mt-3 inline-block">
                 View repository →
               </span>
             </div>

@@ -1,5 +1,6 @@
 import { Cormorant_Garamond, DM_Sans, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
+import { themeInitScript } from "./components/desktop/themeScript";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-serif",
@@ -17,7 +18,7 @@ const dmSans = DM_Sans({
 const ibmMono = IBM_Plex_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: ["400", "500", "600"],
 });
 
 export const metadata = {
@@ -27,10 +28,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${cormorant.variable} ${dmSans.variable} ${ibmMono.variable} antialiased`}
       >
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         {children}
       </body>
     </html>

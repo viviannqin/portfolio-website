@@ -19,13 +19,13 @@ const contactLinks = [
 
 const ContactPage = () => {
   return (
-    <div className="page-container flex flex-col justify-center">
+    <div className="page-container">
       <div className="page-header">
         <span className="page-title">Contact</span>
       </div>
 
       <div className="max-w-xl">
-        <p className="text-[#333] text-base sm:text-lg leading-relaxed font-serif-display mb-10">
+        <p className="text-body text-base sm:text-lg leading-relaxed font-serif-display mb-10">
           Feel free to reach out if you&apos;d like to collaborate or just want
           to say hello.
         </p>
@@ -39,7 +39,7 @@ const ContactPage = () => {
                 target={link.href.startsWith("mailto") ? undefined : "_blank"}
                 className="contact-link group flex items-baseline gap-4"
               >
-                <span className="font-serif-display text-2xl sm:text-3xl font-light italic text-[#1a1a1a] group-hover:text-[#666] transition-colors duration-700">
+                <span className="font-serif-display text-2xl sm:text-3xl font-light italic text-fg group-hover:text-muted transition-colors duration-700">
                   {link.label}
                 </span>
               </Link>
