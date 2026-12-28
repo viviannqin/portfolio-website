@@ -81,8 +81,8 @@ const Projects = () => {
   return (
     <div className="page-container">
       <div className="page-header">
-        <span className="page-title">Projects</span>
-        <span className="font-nav text-xs text-muted">
+        <span className="page-title">projects/</span>
+        <span className="font-mono text-xs text-muted">
           {projectsData.length} selected works
         </span>
       </div>
@@ -96,15 +96,15 @@ const Projects = () => {
             className="project-card stagger-item"
           >
             <div className="project-card__top">
-              <h2 className="font-serif-display text-2xl sm:text-[1.65rem] font-light italic text-fg leading-tight">
+              <h2 className="font-mono text-lg font-semibold text-fg leading-tight">
                 {project.title}
               </h2>
-              <p className="text-[0.65rem] text-muted mt-2 font-serif-display tracking-wide">
+              <p className="font-mono text-[0.7rem] text-muted mt-1.5">
                 {formatDate(project.dateStart, project.dateEnd)}
               </p>
             </div>
 
-            <p className="project-card__description text-body text-sm leading-relaxed font-serif-display">
+            <p className="project-card__description font-mono text-[0.78rem] leading-6 text-body">
               {project.description}
             </p>
 
@@ -116,8 +116,8 @@ const Projects = () => {
                   </span>
                 ))}
               </div>
-              <span className="project-card__link font-nav text-[0.6rem] text-muted mt-3 inline-block">
-                View repository →
+              <span className="project-card__link font-mono text-[0.7rem] text-accent mt-3 inline-block">
+                view repository ↗
               </span>
             </div>
           </Link>

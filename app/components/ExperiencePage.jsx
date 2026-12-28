@@ -34,21 +34,17 @@ const clubs = [
 ];
 
 const ExperienceEntry = ({ exp }) => (
-  <div className="experience-entry grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-6 md:gap-12">
+  <div className="experience-entry grid grid-cols-1 md:grid-cols-[1fr_1.7fr] gap-4 md:gap-10">
     <div>
-      <h2 className="font-serif-display text-3xl sm:text-4xl font-light italic text-fg leading-tight">
+      <h2 className="font-mono text-xl sm:text-2xl font-semibold text-fg leading-tight">
         {exp.company}
       </h2>
-      <p className="font-serif-display text-lg sm:text-xl text-body mt-2 leading-snug">
-        {exp.title}
-      </p>
-      <p className="text-xs text-muted mt-2 font-serif-display">{exp.period}</p>
-      <p className="font-nav text-xs text-muted mt-1 tracking-wider">
-        {exp.location}
-      </p>
+      <p className="font-mono text-sm text-body mt-2">{exp.title}</p>
+      <p className="font-mono text-xs text-muted mt-2">{exp.period}</p>
+      <p className="font-mono text-xs text-muted mt-0.5">{exp.location}</p>
     </div>
     <div>
-      <p className="text-body text-sm sm:text-base leading-relaxed font-serif-display mb-4">
+      <p className="font-mono text-[0.82rem] leading-6 text-body mb-4">
         {exp.description}
       </p>
       {exp.tags && (
@@ -66,26 +62,26 @@ const ExperienceEntry = ({ exp }) => (
 
 const ExperiencePage = () => {
   return (
-    <div className="page-container">
+    <div className="page-container max-w-3xl w-full mx-auto">
       <section className="stagger-item">
-        <span className="page-title block mb-8">Internships</span>
+        <span className="page-title block mb-6">internships/</span>
         <div className="space-y-8">
           {internships.map((exp, index) => (
             <article
               key={exp.company}
-              className={`stagger-item ${index > 0 ? "mt-12 pt-4" : ""}`}
+              className={`stagger-item ${index > 0 ? "mt-10 pt-2" : ""}`}
             >
-              {index > 0 && <hr className="divider mb-10" />}
+              {index > 0 && <hr className="divider mb-8" />}
               <ExperienceEntry exp={exp} />
             </article>
           ))}
         </div>
       </section>
 
-      <hr className="divider my-12" />
+      <hr className="divider my-10" />
 
       <section className="stagger-item">
-        <span className="page-title block mb-8">Clubs</span>
+        <span className="page-title block mb-6">clubs/</span>
         <div className="space-y-8">
           {clubs.map((exp) => (
             <article key={exp.company} className="stagger-item">

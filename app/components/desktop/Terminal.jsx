@@ -52,7 +52,7 @@ const Err = ({ children }) => <div className="term__error">{children}</div>;
 
 const WhoAmI = () => (
   <div className="term__block">
-    <div>&gt; Vivian Qin</div>
+    <div>&gt; Hi! I&apos;m Vivian Qin</div>
     <div>&gt; CS + Business @ UBC</div>
     <div>&gt; Software Engineer Intern @ Trulioo</div>
   </div>
@@ -280,7 +280,7 @@ const Terminal = forwardRef(function Terminal(
         active={active}
         onFocus={onFocus}
         onClose={onExit}
-        initialOffset={{ x: -60, y: -10 }}
+        initialOffset={{ x: 0, y: 0 }}
       >
         <div className="term" ref={bodyRef} onMouseUp={focusInput}>
           {history.map((h) => (

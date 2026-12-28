@@ -58,6 +58,7 @@
   --window-border: #cdbdf0;
   --window-shadow: 0 24px 60px rgba(8, 6, 25, 0.55);
   --fg: #f1eeff;
+  --accent: #f2a7c9;
   --body: #d4cfee;
   --muted: #9d97c0;
   --border: #3a3566;
@@ -106,6 +107,7 @@
   --window-border: #d9d3c2;
   --window-shadow: 0 24px 60px rgba(80, 95, 110, 0.18);
   --fg: #1f1d18;
+  --accent: #b85a80;
   --body: #3f3b33;
   --muted: #8a8574;
   --border: #e6e0d0;
@@ -154,6 +156,7 @@
   --window-border: #f2b9a5;
   --window-shadow: 0 24px 60px rgba(70, 30, 55, 0.35);
   --fg: #2a1f24;
+  --accent: #c4567c;
   --body: #4a3a40;
   --muted: #9a8088;
   --border: #f0dcd4;
@@ -747,33 +750,39 @@ body {
 }
 
 /* ---------- Folder content ---------- */
-.font-nav {
-  font-family: var(--font-sans), system-ui, sans-serif;
-  font-variant: small-caps;
-  letter-spacing: 0.12em;
-}
-
-.font-serif-display {
-  font-family: var(--font-serif), Georgia, serif;
+.window--folder .page-enter {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .page-container {
-  padding: 2rem 2.25rem 2.5rem;
+  padding: 2.25rem 2.5rem 2.75rem;
+  font-family: var(--font-mono), monospace;
+}
+
+.page-container--center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
 .page-header {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  margin-bottom: 2rem;
+  margin-bottom: 1.75rem;
 }
 
 .page-title {
-  font-family: var(--font-sans), system-ui, sans-serif;
-  font-variant: small-caps;
-  letter-spacing: 0.15em;
-  font-size: 0.75rem;
-  color: var(--muted);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent);
 }
 
 .divider {
@@ -796,7 +805,8 @@ body {
 }
 
 .project-card {
-  aspect-ratio: 1;
+  min-height: 15rem;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   padding: 1.5rem;
@@ -821,14 +831,14 @@ body {
 }
 
 .project-card:hover h2 {
-  color: var(--muted);
+  color: var(--accent);
 }
 
 .project-card__description {
-  flex: 1;
+  flex: 0 0 auto;
   margin-top: 1rem;
   display: -webkit-box;
-  -webkit-line-clamp: 4;
+  -webkit-line-clamp: 6;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -890,12 +900,11 @@ body {
 }
 
 .contact-link {
-  display: inline-block;
   transition: transform var(--duration-base) ease;
 }
 
 .contact-link:hover {
-  transform: translateX(6px);
+  transform: translateX(4px);
 }
 
 /* ---------- Small screens ---------- */

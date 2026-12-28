@@ -11,6 +11,10 @@ export default {
         fg: "var(--fg)",
         body: "var(--body)",
         muted: "var(--muted)",
+        accent: "var(--accent)",
+      },
+      fontFamily: {
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
     },
   },
